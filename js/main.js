@@ -122,6 +122,7 @@ $(function() {
       2818150, // Cattle Country
       2830430, // Mute Crimson DX
       2926110, // Vay
+      3625250, // Square Off
       4371430, // Twofold Tower
     ];
 
